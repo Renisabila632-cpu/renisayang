@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Reni</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffe4ec, #fff0f5, #e8f0fe);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      color: #333;
+    }
+
+    .card {
+      background: #ffffff;
+      max-width: 480px;
+      width: 100%;
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(214, 51, 108, 0.12);
+    }
+
+    .heart {
+      font-size: 42px;
+      margin-bottom: 12px;
+      display: inline-block;
+      animation: beat 1.4s infinite;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+    }
+
+    h1 {
+      color: #d6336c;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 24px;
+    }
+
+    .message {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #444;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      background-color: #d6336c;
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background-color: #b82558;
+      transform: translateY(-2px);
+    }
+
+    .note {
+      margin-top: 20px;
+      padding: 14px;
+      background-color: #fff5f8;
+      border-radius: 12px;
+      font-size: 14px;
+      color: #a61e4d;
+      display: none;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="heart">❤️</div>
+    <h1>Hai, Reni!</h1>
+    <p class="subtitle">Halaman kecil yang dibuat khusus untukmu</p>
+
+    <p class="message">
+      Terima kasih sudah jadi seseorang yang selalu bikin hari-hari terasa lebih ringan dan menyenangkan. Semoga kamu selalu sehat, bahagia, dan semua hal baik yang kamu impikan bisa terwujud.
+    </p>
+
+    <button class="btn" onclick="tampilkanPesan()">Klik untuk pesan tambahan</button>
+
+    <div class="note" id="pesanTambahan">
+      Jangan lupa jaga kesehatan, istirahat yang cukup, dan tetap semangat ya!
+    </div>
+
+    <footer>
+      Dibuat dengan tulus untuk Reni
+    </footer>
+  </div>
+
+  <script>
+    function tampilkanPesan() {
+      const pesan = document.getElementById('pesanTambahan');
+      if (pesan.style.display === 'block') {
+        pesan.style.display = 'none';
+      } else {
+        pesan.style.display = 'block';
+      }
+    }
+  </script>
+
+</body>
+</html>
